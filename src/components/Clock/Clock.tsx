@@ -55,14 +55,24 @@ const Clock = () => {
 
   return (
     <div className={classes["root"]}>
-      <Digit digit={h1} />
-      <Digit digit={h2} />
+      <div className={classes["tuple-container"]}>
+        <Digit digit={h1} />
+        <Digit digit={h2} />
+      </div>
+
       <div className={classes["divider"]} />
-      <Digit digit={m1} />
-      <Digit digit={m2} />
+
+      <div className={classes["tuple-container"]}>
+        <Digit digit={m1} />
+        <Digit digit={m2} />
+      </div>
+
       <div className={classes["divider"]} />
-      <Digit digit={s1} />
-      <Digit digit={s2} />
+
+      <div className={classes["tuple-container"]}>
+        <Digit digit={s1} />
+        <Digit digit={s2} />
+      </div>
     </div>
   );
 };
