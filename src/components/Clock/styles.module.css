@@ -14,3 +14,18 @@
 .divider {
   margin: 0rem 1rem;
 }
+
+.tuple-container {
+  display: flex;
+  flex-direction: row;
+}
+
+@media (max-width: 430px) {
+  .root {
+    flex-direction: column;
+  }
+
+  .divider {
+    margin: 1rem 0rem;
+  }
+}
