@@ -1,0 +1,20 @@
+.cell {
+  position: relative;
+  width: var(--cell-size);
+  aspect-ratio: 1/1;
+  border: 0.0625rem solid var(--cell-border-color);
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--cell-bgc);
+}
+
+.hand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: left center;
+  width: 100%;
+  height: var(--hand-size);
+  background-color: var(--hand-color);
+  transition: rotate 250ms;
+}

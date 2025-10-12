@@ -1,0 +1,16 @@
+.root {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4rem;
+  border: 0.5rem solid black;
+
+  width: fit-content;
+  margin: auto;
+}
+
+.divider {
+  margin: 0rem 1rem;
+}
